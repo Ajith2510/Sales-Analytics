@@ -1,4 +1,4 @@
-## Guided Excel Project from codebasics
+## Excel Project from codebasics
 ## Sales Report :
 
 
